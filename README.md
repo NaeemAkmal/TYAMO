@@ -1,0 +1,258 @@
+# 💕 TYAMO - Together You And Me Online
+
+<div align="center">
+  <img src="assets/images/logos.jpg" alt="TYAMO Logo" width="200"/>
+</div>
+
+**TYAMO** is a comprehensive relationship management app built with Flutter, designed to help couples stay connected, organized, and emotionally synchronized. The app combines multiple features to enhance relationships through shared activities, mood tracking, communication tools, and personal organization features.
+
+## 🌟 Features
+
+### 🔐 Authentication System
+- **User Registration & Login**: Secure Firebase authentication
+- **Password Recovery**: Easy password reset functionality
+- **Profile Management**: Personalized user profiles with avatars
+
+### 📊 Dashboard & Friend Tracking
+- **Real-time Friend Status**: See if your partner is online/offline
+- **Location Sharing**: View your partner's current location (Township Sector A-1 Lahore)
+- **Profile Integration**: Circular profile avatars with status indicators
+- **Interactive Cards**: Tap to view detailed information
+
+### 🎭 Mood Tracking System
+- **Daily Mood Logging**: Track your emotional state daily
+- **Mood History**: View past mood entries and patterns
+- **Mood Statistics**: Analyze mood trends over time
+- **Visual Mood Interface**: Intuitive mood selection with emojis
+
+### 📝 Personal Organization Tools
+
+#### 📖 Digital Diary
+- Write and save personal diary entries
+- View all past entries in a beautiful card layout
+- Express thoughts and memories with your partner
+
+#### ✅ To-Do Lists
+- Create shared to-do lists for couples
+- Add, edit, and delete tasks
+- Track completed activities together
+- Pre-loaded with romantic suggestions like "Buy gifts", "Call Naeem", "Plan a surprise"
+
+### 🎵 Additional Features
+- **Playlist Management**: Create and share music playlists
+- **Location Services**: Share and track locations
+- **Horoscope**: Daily horoscope readings
+- **Surprise Notes**: Send surprise messages to your partner
+- **Emergency Features**: Quick access to emergency contacts
+- **Activity Tracking**: Log shared activities and memories
+
+### 📱 Photo & Album Management
+- **Photo Albums**: Create shared photo albums
+- **Image Upload**: Share photos with your partner
+- **Gallery View**: Browse shared memories
+- **Profile Pictures**: Custom profile photo management
+
+### 🎨 User Interface
+- **Material Design**: Beautiful, modern UI following Material Design principles
+- **Responsive Layout**: Optimized for different screen sizes using ResponsiveSizer
+- **Custom Animations**: Smooth page transitions and loading animations
+- **Gradient Themes**: Beautiful purple and pink gradient themes
+- **Interactive Elements**: Intuitive navigation with animated bottom bar
+
+## 🛠 Tech Stack
+
+### Frontend
+- **Flutter**: Cross-platform mobile app development
+- **Dart**: Programming language
+- **Material Design**: UI/UX framework
+
+### Backend & Services
+- **Firebase Core**: Backend infrastructure
+- **Firebase Auth**: User authentication
+- **Cloud Firestore**: Real-time database
+- **Firebase Storage**: File and image storage
+
+### State Management
+- **Provider**: State management solution for Flutter
+- **ChangeNotifier**: Reactive programming pattern
+
+### Key Dependencies
+```yaml
+dependencies:
+  flutter: sdk: flutter
+  firebase_core: ^3.15.1
+  firebase_auth: ^5.6.2
+  cloud_firestore: ^5.6.11
+  firebase_storage: ^12.4.9
+  provider: ^6.1.5
+  responsive_sizer: ^3.3.1
+  google_fonts: ^6.2.1
+  page_transition: ^2.1.0
+  animated_bottom_navigation_bar: ^1.4.0
+  image_picker: ^1.1.2
+  circular_profile_avatar: ^2.0.5
+  awesome_dialog: ^3.2.1
+  font_awesome_flutter: ^10.8.0
+```
+
+## 📱 Screenshots
+
+The app includes various screens showcasing:
+- Dashboard with friend status
+- Authentication screens (login, register, forgot password)
+- Mood tracking interface
+- Diary and to-do list management
+- Profile and settings screens
+- Album and photo management
+
+## 🚀 Installation
+
+### Prerequisites
+- Flutter SDK (^3.8.1)
+- Dart SDK
+- Android Studio / VS Code
+- Firebase project setup
+
+### Setup Instructions
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/yourusername/tyamo.git
+   cd tyamo
+   ```
+
+2. **Install dependencies**
+   ```bash
+   flutter pub get
+   ```
+
+3. **Firebase Configuration**
+   - Create a new Firebase project
+   - Add your `google-services.json` (Android) and `GoogleService-Info.plist` (iOS)
+   - Configure Firebase Authentication, Firestore, and Storage
+   - Update `firebase_options.dart` with your configuration
+
+4. **Run the application**
+   ```bash
+   flutter run
+   ```
+
+## 📁 Project Structure
+
+```
+lib/
+├── Controller/
+│   └── User Controller/
+│       └── user_controller.dart          # User authentication logic
+├── Interfaces/
+│   └── Auth/
+│       ├── login_services.dart           # Login API services
+│       ├── register_services.dart        # Registration services
+│       └── forgot_services.dart          # Password recovery
+├── Model/
+│   └── my_user.dart                      # User data model
+├── Services/
+│   └── user_database.dart                # Database operations
+├── Views/
+│   ├── Auth/
+│   │   ├── splash.dart                   # Splash screen
+│   │   ├── login.dart                    # Login screen
+│   │   ├── register.dart                 # Registration screen
+│   │   └── forgot_password.dart          # Password recovery
+│   ├── HomePage/
+│   │   └── dashboard.dart                # Main dashboard
+│   ├── Drawer/
+│   │   ├── profile_screen.dart           # User profile
+│   │   ├── setting_screen.dart           # App settings
+│   │   └── logout_screen.dart            # Logout functionality
+│   └── Features/
+│       └── gradient_button_container.dart # Custom UI components
+├── Our features/
+│   ├── diary_screen.dart                 # Digital diary
+│   ├── to_do_list_screen.dart           # Task management
+│   ├── mood_tabs.dart                    # Mood tracking
+│   ├── playlist_screen.dart              # Music playlists
+│   ├── location_screen.dart              # Location sharing
+│   ├── horoscope.dart                    # Daily horoscope
+│   ├── surprise_notes.dart               # Surprise messages
+│   ├── emergency_screen.dart             # Emergency contacts
+│   └── activity_screen.dart              # Activity logging
+└── mood/
+    ├── mood_today.dart                   # Daily mood entry
+    ├── mood_history.dart                 # Mood history
+    └── mood_stat.dart                    # Mood statistics
+```
+
+## 🔧 Configuration
+
+### Firebase Setup
+1. Create a Firebase project at [Firebase Console](https://console.firebase.google.com/)
+2. Enable Authentication, Firestore Database, and Storage
+3. Configure authentication providers (Email/Password)
+4. Set up Firestore security rules
+5. Download and add configuration files to your project
+
+### App Configuration
+- Update app name and package name in `pubspec.yaml`
+- Configure app icons and splash screens
+- Set up appropriate permissions for camera, storage, and location
+
+## 🤝 Contributing
+
+We welcome contributions to TYAMO! Here's how you can help:
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+### Development Guidelines
+- Follow Flutter/Dart best practices
+- Write clear, commented code
+- Test your features thoroughly
+- Update documentation for new features
+
+## 📋 Roadmap
+
+- [ ] Video calling integration
+- [ ] Chat messaging system
+- [ ] Calendar sync for shared events
+- [ ] Weather integration for location features
+- [ ] Push notifications for important events
+- [ ] Dark mode support
+- [ ] Multi-language support
+- [ ] Voice notes feature
+- [ ] Couples games and challenges
+
+## 🐛 Known Issues
+
+- Location services require proper permissions setup
+- Some images may not load properly without proper Firebase Storage configuration
+- Mood statistics require multiple entries to display meaningful data
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 👥 Authors
+
+- **Naeem Akmal** - *Lead Developer* - [@naeemakmal](https://github.com/naeemakmal)
+
+## 🙏 Acknowledgments
+
+- Flutter team for the amazing framework
+- Firebase for backend services
+- All the open-source contributors whose packages made this project possible
+- The Flutter community for continuous support and inspiration
+
+## 📞 Support
+
+For support, email naeemakmal@example.com or create an issue in this repository.
+
+---
+
+<div align="center">
+  <p>Made with ❤️ for couples everywhere</p>
+  <p>Keep your relationship strong with TYAMO! 💕</p>
+</div>

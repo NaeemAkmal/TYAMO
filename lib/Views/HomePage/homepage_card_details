@@ -1,0 +1,19 @@
+import 'package:flutter/material.dart';
+
+class DashboardCardDetails extends StatelessWidget {
+  final String title;
+  final String description;
+
+  const DashboardCardDetails({super.key, required this.title, required this.description});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text(title)),
+      body: Padding(
+        padding: const EdgeInsets.all(24.0),
+        child: Text(description, style: const TextStyle(fontSize: 18)),
+      ),
+    );
+  }
+}
