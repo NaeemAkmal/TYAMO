@@ -4,7 +4,19 @@
   <img src="assets/images/logos.jpg" alt="TYAMO Logo" width="200"/>
 </div>
 
-**TYAMO** is a comprehensive social connection and personal management app built with Flutter. The application provides users with tools for mood tracking, personal organization, communication, and shared activities management. It features real-time synchronization, multimedia sharing, and collaborative planning tools.
+**TYAMO** is a comprehensive social connection and personal management application developed using Flutter framework with Firebase backend integration. This cross-platform mobile application serves as a unified platform for personal productivity, emotional wellness tracking, social connectivity, and multimedia management.
+
+## 📋 Project Overview
+
+TYAMO combines multiple essential functionalities into a single, cohesive mobile experience:
+
+- **Personal Wellness Tracking**: Advanced mood monitoring system with historical analysis and statistical insights
+- **Digital Organization Tools**: Integrated diary system and collaborative task management
+- **Social Connectivity**: Real-time user status tracking, location sharing, and multimedia album management
+- **Entertainment Features**: Music playlist curation, daily horoscope integration, and messaging system
+- **Utility Functions**: Emergency contact management, activity logging, and device information tracking
+
+The application follows modern mobile development principles with Material Design UI/UX guidelines, responsive layout architecture, and secure authentication protocols. Built with scalability in mind, TYAMO utilizes Firebase services for real-time data synchronization, user authentication, and cloud storage management.
 
 ## 🌟 Features
 
@@ -117,8 +129,8 @@ The app includes various screens showcasing:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/tyamo.git
-   cd tyamo
+   git clone https://github.com/NaeemAkmal/TYAMO.git
+   cd TYAMO
    ```
 
 2. **Install dependencies**
@@ -212,6 +224,61 @@ We welcome contributions to TYAMO! Here's how you can help:
 - Write clear, commented code
 - Test your features thoroughly
 - Update documentation for new features
+
+## 🏧 Architecture & Implementation
+
+### Application Architecture
+- **MVC Pattern**: Model-View-Controller architecture with clear separation of concerns
+- **Provider Pattern**: State management using Provider for reactive programming
+- **Firebase Integration**: Backend-as-a-Service (BaaS) for authentication, database, and storage
+- **Responsive Design**: Adaptive UI components using ResponsiveSizer for different screen sizes
+
+### Core Modules
+
+#### Authentication Module (`lib/Controller/`, `lib/Interfaces/Auth/`)
+- **UserController**: Manages user authentication state with ChangeNotifier
+- **Firebase Auth Integration**: Secure login/registration with email/password
+- **Auto-login**: Persistent session management with automatic user state detection
+- **Password Recovery**: Email-based password reset functionality
+
+#### Data Management (`lib/Services/`, `lib/Model/`)
+- **UserDatabase Service**: Firestore operations for user data CRUD
+- **MyUser Model**: User data model with profile information
+- **Real-time Updates**: Live data synchronization across connected users
+
+#### UI Components (`lib/Views/`)
+- **Modular Screen Architecture**: Organized by feature-specific directories
+- **Reusable Widgets**: Custom components for consistent UI/UX
+- **Navigation System**: Drawer navigation with animated bottom bar
+- **Material Design 3**: Modern UI components following Google's design guidelines
+
+#### Feature Modules (`lib/Our features/`, `lib/mood/`)
+- **Mood Tracking**: Three-tab system (Today, History, Statistics)
+- **Task Management**: CRUD operations for shared to-do lists
+- **Diary System**: Personal journaling with card-based display
+- **Media Management**: Image picker integration with Firebase Storage
+- **Location Services**: GPS tracking and sharing capabilities
+
+### Technical Specifications
+
+#### Performance Optimizations
+- **Lazy Loading**: Efficient memory management for large datasets
+- **Image Caching**: Optimized image loading with circular profile avatars
+- **State Persistence**: Provider-based state management for app lifecycle
+- **Responsive Layouts**: Adaptive UI for phones, tablets, and different orientations
+
+#### Security Features
+- **Firebase Security Rules**: Server-side data validation and access control
+- **Authentication Tokens**: JWT-based secure API communication
+- **Data Encryption**: Firebase built-in encryption for data at rest and in transit
+- **Input Validation**: Client-side validation for all user inputs
+
+#### Database Schema
+- **Users Collection**: Profile data, authentication info, preferences
+- **Moods Collection**: Daily mood entries with timestamps and metadata
+- **Tasks Collection**: Shared to-do items with completion status
+- **Diary Collection**: Personal journal entries with rich text support
+- **Albums Collection**: Photo metadata with Firebase Storage references
 
 ## 📋 Roadmap
 
