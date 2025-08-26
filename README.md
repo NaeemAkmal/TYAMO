@@ -1,10 +1,10 @@
-# 💕 TYAMO - Together You And Me Online
+# 📱 TYAMO - Together You And Me Online
 
 <div align="center">
   <img src="assets/images/logos.jpg" alt="TYAMO Logo" width="200"/>
 </div>
 
-**TYAMO** is a comprehensive relationship management app built with Flutter, designed to help couples stay connected, organized, and emotionally synchronized. The app combines multiple features to enhance relationships through shared activities, mood tracking, communication tools, and personal organization features.
+**TYAMO** is a comprehensive social connection and personal management app built with Flutter. The application provides users with tools for mood tracking, personal organization, communication, and shared activities management. It features real-time synchronization, multimedia sharing, and collaborative planning tools.
 
 ## 🌟 Features
 
@@ -13,11 +13,11 @@
 - **Password Recovery**: Easy password reset functionality
 - **Profile Management**: Personalized user profiles with avatars
 
-### 📊 Dashboard & Friend Tracking
-- **Real-time Friend Status**: See if your partner is online/offline
-- **Location Sharing**: View your partner's current location (Township Sector A-1 Lahore)
+### 📊 Dashboard & User Tracking
+- **Real-time User Status**: See if connected users are online/offline
+- **Location Sharing**: View connected user locations with precise coordinates
 - **Profile Integration**: Circular profile avatars with status indicators
-- **Interactive Cards**: Tap to view detailed information
+- **Interactive Cards**: Tap to view detailed user information
 
 ### 🎭 Mood Tracking System
 - **Daily Mood Logging**: Track your emotional state daily
@@ -29,28 +29,28 @@
 
 #### 📖 Digital Diary
 - Write and save personal diary entries
-- View all past entries in a beautiful card layout
-- Express thoughts and memories with your partner
+- View all past entries in an organized card layout
+- Express thoughts and document daily experiences
 
 #### ✅ To-Do Lists
-- Create shared to-do lists for couples
-- Add, edit, and delete tasks
-- Track completed activities together
-- Pre-loaded with romantic suggestions like "Buy gifts", "Call Naeem", "Plan a surprise"
+- Create shared task lists with connected users
+- Add, edit, and delete tasks efficiently
+- Track completed activities and progress
+- Pre-loaded with sample tasks for better user experience
 
 ### 🎵 Additional Features
 - **Playlist Management**: Create and share music playlists
-- **Location Services**: Share and track locations
-- **Horoscope**: Daily horoscope readings
-- **Surprise Notes**: Send surprise messages to your partner
+- **Location Services**: Share and track user locations
+- **Horoscope**: Daily horoscope readings and predictions
+- **Notes System**: Send messages and notes to connected users
 - **Emergency Features**: Quick access to emergency contacts
-- **Activity Tracking**: Log shared activities and memories
+- **Activity Tracking**: Log and monitor shared activities
 
 ### 📱 Photo & Album Management
-- **Photo Albums**: Create shared photo albums
-- **Image Upload**: Share photos with your partner
-- **Gallery View**: Browse shared memories
-- **Profile Pictures**: Custom profile photo management
+- **Photo Albums**: Create and organize shared photo collections
+- **Image Upload**: Upload and share photos with connected users
+- **Gallery View**: Browse and organize uploaded content
+- **Profile Pictures**: Manage user profile images
 
 ### 🎨 User Interface
 - **Material Design**: Beautiful, modern UI following Material Design principles
@@ -223,7 +223,7 @@ We welcome contributions to TYAMO! Here's how you can help:
 - [ ] Dark mode support
 - [ ] Multi-language support
 - [ ] Voice notes feature
-- [ ] Couples games and challenges
+- [ ] Social games and challenges
 
 ## 🐛 Known Issues
 
@@ -253,6 +253,6 @@ For support, email naeemakmal@example.com or create an issue in this repository.
 ---
 
 <div align="center">
-  <p>Made with ❤️ for couples everywhere</p>
-  <p>Keep your relationship strong with TYAMO! 💕</p>
+  <p>Made with ❤️ using Flutter & Firebase</p>
+  <p>TYAMO - Connecting people through technology 📱</p>
 </div>
