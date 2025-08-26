@@ -304,7 +304,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Authors
 
-- **Naeem Akmal** - *Lead Developer* - [@naeemakmal](https://github.com/naeemakmal)
+- **Naeem Akmal** - *Lead Developer* - [@naeemakmal](https://github.com/NaeemAkmal)
 
 ## 🙏 Acknowledgments
 
@@ -315,7 +315,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-For support, email naeemakmal@example.com or create an issue in this repository.
+For support, email naeemakmaltts15@gmail.com or create an issue in this repository.
 
 ---
 
